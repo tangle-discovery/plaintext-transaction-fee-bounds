@@ -1,0 +1,20 @@
+{
+  "doi": "10.2139/ssrn.7812458",
+  "title": "Simple-to-Participate Transaction Fee Mechanisms for Scarce Block Space Need Encrypted Bids",
+  "author": [
+    "Tingyi",
+    "Lin"
+  ],
+  "created_utc": "2026-12-11T14:40:14Z",
+  "record_url": "https://api.crossref.org/works/10.2139/ssrn.7812458",
+  "excerpt": "every plaintext TFM",
+  "sentence_sha256": {
+    "model": "964baf89d23b936310fe63934a51cb4febf1f01972efd5b795788837663ab89b",
+    "multiple bids": "80c02f6ddf40a612a6c11aa6376e4f76387558cd758dcc656f93a1a03121dcc7",
+    "single bid and finite population bound": "0705a03f38d50cee3bdd5bc563d4bccc3b042baf74a8693cb0f0b09984622eac"
+  },
+  "question": "mechanisms for unbounded distributions",
+  "question_pdf": "https://arxiv.org/pdf/2512.02354v1.pdf",
+  "question_pdf_sha256": "7e32f3ed6eba9a649c771ced750c6e773ade16b890c45664e8332228938c2af0",
+  "question_page": 27
+}
